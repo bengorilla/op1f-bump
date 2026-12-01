@@ -1,0 +1,7 @@
+# Generated or downloaded: rebuilt by `make`, `make wavs`, `make pack`, or fetched again (see README).
+build/
+wav/
+out/
+ref/
+.DS_Store
+__pycache__/

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">
+<!-- The OP-1 Field line drawing is open-field's (github.com/LaP0573/open-field, builder/index.html, MIT). -->
+<rect width="1000" height="440" fill="#FFFFFF"/>
+<defs><pattern id="dw-grille" width="6.7" height="6.7" patternUnits="userSpaceOnUse"><circle cx="3.3" cy="3.3" r="1.9" fill="#111111"/></pattern></defs>
+<g id="unit" fill="#ffffff" stroke="#111111" stroke-width="1.1" font-family="Consolas, 'SF Mono', Menlo, monospace" text-anchor="middle">
+<rect x="2" y="2" width="958" height="343" rx="16.7" fill="#f8f8f5" stroke-width="1.6"/>
+<rect x="14.3" y="14.2" width="891.6" height="318.6" rx="5" fill="none" stroke="#cdcdc8" stroke-width="1"/>
+<g class="speaker" data-name="speaker"><rect x="18.5" y="18.4" width="101.8" height="101.8" rx="4"/><rect x="29.4" y="29.3" width="80" height="80" rx="18" fill="url(#dw-grille)" stroke="none"/></g>
+<g class="knob" data-name="volume"><rect x="122.7" y="18.4" width="49.7" height="49.7" rx="4"/><circle cx="147.5" cy="43.3" r="16.9" fill="#ffffff"/><circle cx="147.5" cy="43.3" r="12.9" fill="none" stroke="#cdcdc8" stroke-width="0.8"/><path d="M147.5 40.3v-8" stroke-linecap="round" stroke-width="1.6"/></g>
+<g class="key" data-name="blank"><rect x="174.8" y="18.4" width="49.7" height="49.7" rx="4"/><rect x="182.9" y="26.5" width="33.5" height="33.5" rx="7"/></g>
+<g class="key" data-name="help"><rect x="122.7" y="70.5" width="49.7" height="49.7" rx="4"/><circle cx="147.5" cy="95.4" r="17.2"/><rect x="141" y="90.4" width="13" height="8" rx="4" fill="none"/><path d="M145.5 98.4l-2 4 5-3" fill="none" stroke-linejoin="round"/></g>
+<g class="key" data-name="tempo"><rect x="174.8" y="70.5" width="49.7" height="49.7" rx="4"/><circle cx="199.6" cy="95.4" r="17.2"/><path d="M196.1 100.4l3.5-11 3.5 11z" fill="none" stroke-linejoin="round"/><path d="M199.6 97.4l5-6" stroke-linecap="round"/></g>
+<g class="screen" data-name="screen"><rect x="225.1" y="17.1" width="209.2" height="104.5" rx="2" fill="#0b0b0c" stroke="none"/></g>
+<g class="enc" data-name="blue"><rect x="435.2" y="18.4" width="101.8" height="101.8" rx="4"/><circle cx="486.1" cy="69.3" r="28.4" fill="#ffffff"/><circle cx="486.1" cy="69.3" r="16.7" fill="#3C6087"/><circle cx="486.1" cy="69.3" r="12.1" fill="#4C7DA8" stroke="none"/></g>
+<g class="enc" data-name="ochre"><rect x="539.4" y="18.4" width="101.8" height="101.8" rx="4"/><circle cx="590.3" cy="69.3" r="28.4" fill="#ffffff"/><circle cx="590.3" cy="69.3" r="16.7" fill="#8A653C"/><circle cx="590.3" cy="69.3" r="12.1" fill="#AD8959" stroke="none"/></g>
+<g class="enc" data-name="grey"><rect x="643.6" y="18.4" width="101.8" height="101.8" rx="4"/><circle cx="694.5" cy="69.3" r="28.4" fill="#ffffff"/><circle cx="694.5" cy="69.3" r="16.7" fill="#A2A4A6"/><circle cx="694.5" cy="69.3" r="12.1" fill="#CDD0C2" stroke="none"/></g>
+<g class="enc" data-name="red"><rect x="747.8" y="18.4" width="101.8" height="101.8" rx="4"/><circle cx="798.7" cy="69.3" r="28.4" fill="#ffffff"/><circle cx="798.7" cy="69.3" r="16.7" fill="#E52817"/><circle cx="798.7" cy="69.3" r="12.1" fill="#FF3710" stroke="none"/></g>
+<g class="key" data-name="needle"><rect x="852" y="18.4" width="49.7" height="49.7" rx="4"/><circle cx="876.8" cy="43.3" r="17.2"/><path d="M872.8 47.3l6-6" stroke="#E52817" stroke-width="1.4" stroke-linecap="round"/><circle cx="879.3" cy="40.8" r="2" fill="#E52817" stroke="none"/></g>
+<g class="key" data-name="com"><rect x="852" y="70.5" width="49.7" height="49.7" rx="4"/><circle cx="876.8" cy="95.4" r="17.2"/><circle cx="876.8" cy="90.4" r="2.6" fill="none" stroke-width="0.9"/><circle cx="876.8" cy="90.4" r="0.9" fill="#111111" stroke="none"/><text x="876.8" y="101.4" font-size="7.5" fill="#111111" stroke="none">COM</text></g>
+<g class="key" data-name="seq"><rect x="852" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="876.8" cy="147.5" r="17.2"/><circle cx="871.8" cy="149.5" r="1.3" fill="#111111" stroke="none"/><circle cx="875.3" cy="145.5" r="1.3" fill="#111111" stroke="none"/><circle cx="878.3" cy="149.5" r="1.3" fill="#111111" stroke="none"/><circle cx="881.8" cy="149.5" r="1.3" fill="#111111" stroke="none"/></g>
+<g class="key" data-name="synth"><rect x="18.5" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="43.4" cy="147.5" r="17.2"/><path d="M37.4 147.5c2-10 4-10 6 0s4 10 6 0" fill="none"/></g>
+<g class="key" data-name="drum"><rect x="70.6" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="95.4" cy="147.5" r="17.2"/><circle cx="95.4" cy="146.5" r="4.5" fill="none"/><circle cx="95.4" cy="146.5" r="1.2" fill="#111111" stroke="none"/><path d="M95.4 151v5"/></g>
+<g class="key" data-name="tape"><rect x="122.7" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="147.5" cy="147.5" r="17.2"/><circle cx="144" cy="147.5" r="2.8" fill="none"/><circle cx="151" cy="147.5" r="2.8" fill="none"/><path d="M144 150.3h7"/></g>
+<g class="key" data-name="mixer"><rect x="174.8" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="199.6" cy="147.5" r="17.2"/><path d="M195.1 151.5v-5"/><path d="M198.1 151.5v-8"/><path d="M201.1 151.5v-6"/><path d="M204.1 151.5v-4"/></g>
+<g class="key" data-name="t1"><rect x="226.9" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="251.7" cy="147.5" r="17.2"/><text x="251.7" y="153.5" font-size="17" fill="#111111" stroke="none" font-weight="300">1</text></g>
+<g class="key" data-name="t2"><rect x="279" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="303.8" cy="147.5" r="17.2"/><text x="303.8" y="153.5" font-size="17" fill="#111111" stroke="none" font-weight="300">2</text></g>
+<g class="key" data-name="t3"><rect x="331.1" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="355.9" cy="147.5" r="17.2"/><text x="355.9" y="153.5" font-size="17" fill="#111111" stroke="none" font-weight="300">3</text></g>
+<g class="key" data-name="t4"><rect x="383.2" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="408" cy="147.5" r="17.2"/><text x="408" y="153.5" font-size="17" fill="#111111" stroke="none" font-weight="300">4</text></g>
+<g class="key" data-name="n1"><rect x="435.2" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="460.1" cy="147.5" r="17.2"/><text x="460.1" y="148.5" font-size="11" fill="#111111" stroke="none">1</text><text x="460.1" y="157" font-size="6.5" fill="#111111" stroke="none">IN</text></g>
+<g class="key" data-name="n2"><rect x="487.3" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="512.2" cy="147.5" r="17.2"/><text x="512.2" y="148.5" font-size="11" fill="#111111" stroke="none">2</text><text x="512.2" y="157" font-size="6.5" fill="#111111" stroke="none">OUT</text></g>
+<g class="key" data-name="n3"><rect x="539.4" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="564.3" cy="147.5" r="17.2"/><text x="564.3" y="148.5" font-size="11" fill="#111111" stroke="none">3</text><path d="M560.8 156.1h5a2.2 2.2 0 0 0 0-4.4h-1" fill="none" stroke-width="0.9"/><path d="M562.8 157.7l-2.2-1.6 2.2-1.6" fill="none" stroke-width="0.9"/></g>
+<g class="key" data-name="n4"><rect x="591.5" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="616.4" cy="147.5" r="17.2"/><text x="616.4" y="148.5" font-size="11" fill="#111111" stroke="none">4</text><circle cx="614.1" cy="155" r="1.7" fill="none" stroke-width="0.9"/><circle cx="618.7" cy="155" r="1.7" fill="none" stroke-width="0.9"/></g>
+<g class="key" data-name="n5"><rect x="643.6" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="668.5" cy="147.5" r="17.2"/><text x="668.5" y="148.5" font-size="11" fill="#111111" stroke="none">5</text><text x="668.5" y="157" font-size="6.5" fill="#111111" stroke="none">Я</text></g>
+<g class="key" data-name="n6"><rect x="695.7" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="720.6" cy="147.5" r="17.2"/><text x="720.6" y="148.5" font-size="11" fill="#111111" stroke="none">6</text><text x="720.6" y="157" font-size="6.5" fill="#111111" stroke="none">····</text></g>
+<g class="key" data-name="n7"><rect x="747.8" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="772.6" cy="147.5" r="17.2"/><text x="772.6" y="148.5" font-size="11" fill="#111111" stroke="none">7</text><text x="772.6" y="157" font-size="6.5" fill="#111111" stroke="none">M1</text></g>
+<g class="key" data-name="n8"><rect x="799.9" y="122.6" width="49.7" height="49.7" rx="4"/><circle cx="824.7" cy="147.5" r="17.2"/><text x="824.7" y="148.5" font-size="11" fill="#111111" stroke="none">8</text><text x="824.7" y="157" font-size="6.5" fill="#111111" stroke="none">M2</text></g>
+<g class="key" data-name="lift"><rect x="18.5" y="174.7" width="49.7" height="49.7" rx="4"/><circle cx="43.4" cy="199.5" r="17.2"/><path d="M38.4 204.5h10M43.4 201.5v-9m-3.5 3.5 3.5-3.5 3.5 3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="key" data-name="drop"><rect x="70.6" y="174.7" width="49.7" height="49.7" rx="4"/><circle cx="95.4" cy="199.5" r="17.2"/><path d="M90.4 204.5h10M95.4 193.5v9m-3.5-3.5 3.5 3.5 3.5-3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="key" data-name="split"><rect x="122.7" y="174.7" width="49.7" height="49.7" rx="4"/><circle cx="147.5" cy="199.5" r="17.2"/><circle cx="142.5" cy="196" r="1.8" fill="none" stroke-width="1.1"/><circle cx="142.5" cy="203" r="1.8" fill="none" stroke-width="1.1"/><path d="M144.1 197l10 6M144.1 202l10-6" fill="none" stroke-width="1.1"/></g>
+<g class="plates"><rect x="174.5" y="174.7" width="75.9" height="49.7" rx="4"/><rect x="252.8" y="174.7" width="49.8" height="49.7" rx="4"/><rect x="305" y="174.7" width="75.7" height="49.7" rx="4"/><rect x="383.1" y="174.7" width="75.7" height="49.7" rx="4"/><rect x="461.1" y="174.7" width="75.7" height="49.7" rx="4"/><rect x="539.3" y="174.7" width="75.9" height="49.7" rx="4"/><rect x="617.6" y="174.7" width="49.8" height="49.7" rx="4"/><rect x="669.8" y="174.7" width="75.7" height="49.7" rx="4"/><rect x="747.8" y="174.7" width="75.7" height="49.7" rx="4"/><rect x="825.9" y="174.7" width="75.7" height="49.7" rx="4"/></g>
+<g class="key dark" data-name="b1"><circle cx="225.6" cy="199.5" r="17.2" fill="#2B4766"/></g>
+<g class="key dark" data-name="b2"><circle cx="277.7" cy="199.5" r="17.2" fill="#2B4766"/></g>
+<g class="key dark" data-name="b3"><circle cx="329.7" cy="199.5" r="17.2" fill="#2B4766"/></g>
+<g class="key dark" data-name="b4"><circle cx="434" cy="199.5" r="17.2" fill="#634728"/></g>
+<g class="key dark" data-name="b5"><circle cx="486.2" cy="199.5" r="17.2" fill="#634728"/></g>
+<g class="key dark" data-name="b6"><circle cx="590.4" cy="199.5" r="17.2" fill="#717375"/></g>
+<g class="key dark" data-name="b7"><circle cx="642.5" cy="199.5" r="17.2" fill="#717375"/></g>
+<g class="key dark" data-name="b8"><circle cx="694.5" cy="199.5" r="17.2" fill="#A81C10"/></g>
+<g class="key dark" data-name="b9"><circle cx="798.8" cy="199.5" r="17.2" fill="#A81C10"/></g>
+<g class="key dark" data-name="b10"><circle cx="850.8" cy="199.5" r="17.2" fill="#A81C10"/></g>
+<g class="key" data-name="rec"><rect x="18.5" y="226.8" width="49.7" height="49.7" rx="4"/><circle cx="43.4" cy="251.6" r="17.2"/><circle cx="43.4" cy="251.6" r="3.4" fill="#E52817" stroke="none"/></g>
+<g class="key" data-name="play"><rect x="70.6" y="226.8" width="49.7" height="49.7" rx="4"/><circle cx="95.4" cy="251.6" r="17.2"/><path d="M92.4 247.1l7.5 4.5-7.5 4.5z" fill="#111111" stroke="none"/></g>
+<g class="key" data-name="stop"><rect x="122.7" y="226.8" width="49.7" height="49.7" rx="4"/><circle cx="147.5" cy="251.6" r="17.2"/><rect x="144" y="248.1" width="7" height="7" fill="#111111" stroke="none"/></g>
+<g class="key" data-name="left"><rect x="18.5" y="278.9" width="49.7" height="49.7" rx="4"/><circle cx="43.4" cy="303.7" r="17.2"/><path d="M48.9 303.7h-11m4-4-4 4 4 4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="key" data-name="right"><rect x="70.6" y="278.9" width="49.7" height="49.7" rx="4"/><circle cx="95.4" cy="303.7" r="17.2"/><path d="M89.9 303.7h11m-4-4 4 4-4 4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="key" data-name="shift"><rect x="122.7" y="278.9" width="49.7" height="49.7" rx="4"/><circle cx="147.5" cy="303.7" r="17.2"/><text x="147.5" y="306.7" font-size="9" fill="#111111" stroke="none">shift</text></g>
+<g class="key" data-name="w1"><rect x="174.8" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#3C6087" x="182.3" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w2"><rect x="226.9" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#3C6087" x="234.4" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w3"><rect x="279" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#3C6087" x="286.5" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w4"><rect x="331.1" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#8A653C" x="338.6" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w5"><rect x="383.2" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#8A653C" x="390.7" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w6"><rect x="435.2" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#8A653C" x="442.8" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w7"><rect x="487.3" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#A2A4A6" x="494.9" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w8"><rect x="539.4" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#A2A4A6" x="546.9" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w9"><rect x="591.5" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#A2A4A6" x="599" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w10"><rect x="643.6" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#E52817" x="651.1" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w11"><rect x="695.7" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#E52817" x="703.2" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w12"><rect x="747.8" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#E52817" x="755.3" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w13"><rect x="799.9" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#E52817" x="807.4" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="key" data-name="w14"><rect x="852" y="226.8" width="49.7" height="101.8" rx="4"/><rect fill="#E52817" x="859.5" y="234.6" width="34.5" height="86.3" rx="17.2"/></g>
+<g class="mic" data-name="mic"><circle cx="932" cy="43.3" r="2" fill="#111111" stroke="none"/></g>
+<g class="meter" data-name="meter" fill="none" stroke-width="1"><rect x="930.5" y="117" width="3" height="61.1" rx="1.5"/><path d="M917.2 136H948.1"/></g>
+<g class="port" data-name="audio-out"><rect x="958.4" y="85.4" width="3.2" height="20" rx="1.6" fill="#111111" stroke="none"/></g>
+<g class="port" data-name="audio-in"><rect x="958.4" y="137.5" width="3.2" height="20" rx="1.6" fill="#111111" stroke="none"/></g>
+<g class="port" data-name="usb-c"><rect x="958" y="185.6" width="4" height="27.9" rx="2" fill="#111111" stroke="none"/></g>
+<g class="switch" data-name="power"><rect x="959" y="261.4" width="10.6" height="32.8" rx="2.5" fill="#f8f8f5"/></g>
+</g>
+  
+<text x="199.7" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">F</text>
+<circle cx="199.7" cy="252" r="3.4" fill="#FFFFFF"/>
+<text x="251.8" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">G</text>
+<text x="303.9" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">A</text>
+<text x="356.0" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">B</text>
+<circle cx="356.0" cy="252" r="3.4" fill="#FFFFFF"/>
+<text x="408.1" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">C</text>
+<text x="460.2" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">D</text>
+<text x="512.2" y="311" font-size="15" font-weight="700" fill="#111111" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">E</text>
+<circle cx="512.2" cy="252" r="3.4" fill="#111111"/>
+<text x="564.4" y="311" font-size="15" font-weight="700" fill="#111111" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">F</text>
+<text x="616.5" y="311" font-size="15" font-weight="700" fill="#111111" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">G</text>
+<text x="668.6" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">A</text>
+<text x="720.6" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">B</text>
+<circle cx="720.6" cy="252" r="3.4" fill="#FFFFFF"/>
+<text x="772.8" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">C</text>
+<text x="824.9" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">D</text>
+<text x="877.0" y="311" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">E</text>
+<path d="M177.8 358 v10 H325.7 v-10" fill="none" stroke="#3C6087" stroke-width="3" stroke-linejoin="round"/>
+<text x="251.8" y="394" font-size="20" font-weight="700" fill="#3C6087" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">FM</text>
+<path d="M334.1 358 v10 H482.0 v-10" fill="none" stroke="#8A653C" stroke-width="3" stroke-linejoin="round"/>
+<text x="408.1" y="394" font-size="20" font-weight="700" fill="#8A653C" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">kick</text>
+<path d="M490.4 358 v10 H638.3 v-10" fill="none" stroke="#717375" stroke-width="3" stroke-linejoin="round"/>
+<text x="564.4" y="394" font-size="20" font-weight="700" fill="#717375" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">skin</text>
+<path d="M646.7 358 v10 H898.8 v-10" fill="none" stroke="#E52817" stroke-width="3" stroke-linejoin="round"/>
+<text x="772.8" y="394" font-size="20" font-weight="700" fill="#E52817" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace">hat</text>
+<circle cx="178" cy="424" r="3.4" fill="#111111"/>
+<text x="188" y="428.5" font-size="13" fill="#111111" font-family="Consolas, 'SF Mono', Menlo, monospace">the knobs' own sound. The octave keys transpose the kit; the zones stay put.</text>
+</svg>

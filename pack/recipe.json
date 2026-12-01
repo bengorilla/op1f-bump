@@ -1,0 +1,125 @@
+{
+  "about": "bump: a four-drum synth engine (FM, kick, modal skin, hat) in the unit's engine list. Eight values, two a drum: knobs ratio punch material tune, shift + knobs bend body stretch metal. The 24 keys in four zones, F G A | B C D | E F G | A B C, each key a named variation of its drum. Its voices' state is static data; no working memory. Two sounds, reaches and far. T1 shows a page of gears, a big and a small gear for each value, turning with it; on it a knob's click mutes or unmutes its drum, and the knobs move the values 6 units a detent. The zones are fixed to the keys: each key pressed is paired with its note, so it plays its own drum whatever the octave, and the octave keys transpose the kit. For notes from MIDI and sequencers the octave last played (or counted from the octave keys) is kept for each synth slot with its sound (bump_octave). A key held past a quarter of a second: the kick and FM sustain, the hat rings and chokes when let go, the skin is damped when let go. Changes no place of the firmware; needs the base (level 10).",
+  "name": "bump",
+  "version": 5,
+  "interface": 1,
+  "build": "build_bump",
+  "sources": [
+    "../../dsp/or_engine.cpp",
+    "../../dsp/or_kick.cpp",
+    "../../dsp/or_fm.cpp",
+    "../../dsp/or_skin.cpp",
+    "../../dsp/or_hat.cpp",
+    "../../dsp/or_tables.cpp",
+    "../../pack/or_page.cpp",
+    "../../pack/bump.cpp",
+    "../../pack/bump_card.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [],
+  "card": {
+    "level": 10,
+    "frame": "bump_frame",
+    "pick": null,
+    "pictures": false,
+    "input": "bump_input",
+    "folders": [],
+    "asks": [
+      {
+        "kind": "engine",
+        "name": "bump",
+        "stereo": false,
+        "cycles": 40000,
+        "voice_bytes": 0,
+        "voice_align": 4,
+        "render": "bump_render",
+        "reset": "bump_reset",
+        "shown": "bump_shown",
+        "params": [
+          {
+            "name": "ratio",
+            "low": 0,
+            "high": 100,
+            "start": 35
+          },
+          {
+            "name": "punch",
+            "low": 0,
+            "high": 100,
+            "start": 55
+          },
+          {
+            "name": "material",
+            "low": 0,
+            "high": 100,
+            "start": 25
+          },
+          {
+            "name": "tune",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "bend",
+            "low": 0,
+            "high": 100,
+            "start": 40
+          },
+          {
+            "name": "body",
+            "low": 0,
+            "high": 100,
+            "start": 45
+          },
+          {
+            "name": "stretch",
+            "low": 0,
+            "high": 100,
+            "start": 50
+          },
+          {
+            "name": "metal",
+            "low": 0,
+            "high": 100,
+            "start": 45
+          }
+        ],
+        "sounds": [
+          {
+            "name": "reaches",
+            "file": "reaches.json"
+          },
+          {
+            "name": "far",
+            "file": "far.json"
+          }
+        ]
+      },
+      {
+        "kind": "notes",
+        "name": "notes",
+        "note": "bump_note"
+      },
+      {
+        "kind": "keeps",
+        "name": "octave",
+        "changed": "bump_changed",
+        "keys": [
+          {
+            "name": "bump_octave",
+            "files": [
+              "synth"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}
